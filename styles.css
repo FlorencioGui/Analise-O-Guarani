@@ -103,34 +103,36 @@ main section article ul li br {
 /* Tablets e telas médias (até 768px) */
 @media (max-width: 768px) {
   html {
-    scroll-padding-top: 80px;
+    scroll-padding-top: 70px;
   }
 
   header {
-    flex-direction: column;
+    flex-direction: row;
     gap: 15px;
-    padding: 15px 20px;
+    padding: 10px 15px;
+    justify-content: space-between;
   }
 
   .titulo {
-    width: 100%;
-    font-size: 20px;
+    width: auto;
+    font-size: 16px;
     margin: 0;
+    min-width: 120px;
   }
 
   header nav ul {
-    gap: 20px;
-    justify-content: center;
+    gap: 12px;
+    justify-content: flex-start;
     flex-wrap: wrap;
   }
 
   header nav a {
-    font-size: 15px;
+    font-size: 13px;
   }
 
   main {
     padding: 0 20px;
-    margin: 30px auto;
+    margin: 0px auto;
   }
 
   main section h2 {
@@ -150,33 +152,34 @@ main section article ul li br {
 /* Smartphones (até 480px) */
 @media (max-width: 480px) {
   html {
-    scroll-padding-top: 70px;
+    scroll-padding-top: 60px;
   }
 
   header {
-    flex-direction: column;
-    gap: 10px;
-    padding: 10px 15px;
+    flex-direction: row;
+    gap: 8px;
+    padding: 8px 10px;
+    justify-content: space-between;
   }
 
   .titulo {
-    font-size: 18px;
+    font-size: 12px;
     margin: 0;
+    min-width: 70px;
   }
 
   header nav ul {
-    gap: 15px;
-    justify-content: center;
-    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
   }
 
   header nav a {
-    font-size: 13px;
+    font-size: 12px;
   }
 
   main {
-    padding: 0 15px;
-    margin: 20px auto;
+    padding: 15px 15px;
+    margin: 0px auto;
     max-width: 100%;
   }
 
